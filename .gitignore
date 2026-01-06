@@ -6,3 +6,4 @@ vite.config.ts.*
 *.tar.gz
 package-lock.json
 package.json
+config.bat
